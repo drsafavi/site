@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Projects Portfolio</title>
+<meta name="description" content="A portfolio of my projects.">
+<link rel="icon" href="data:,">
+<style>
+/* Minimal, dependency-free styles */
+:root {
+  --bg: #0f172a;        /* slate-900 */
+  --panel: #111827;     /* gray-900 */
+  --text: #f8fafc;      /* slate-50 */
+  --muted: #cbd5e1;     /* slate-300 */
+  --primary: #2563eb;   /* blue-600 */
+  --accent: #1f2937;    /* gray-800 */
+  --card: #0b1224;      /* near-slate */
+  --radi: 14px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: linear-gradient(180deg, var(--bg) 0%, #0b1020 100%);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.55;
+}
+.container { max-width: 1120px; margin: 0 auto; padding: 24px; }
+.header {
+  position: sticky; top: 0; z-index: 10;
+  backdrop-filter: blur(6px);
+  background: rgba(15, 23, 42, 0.8);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+.brand { display: flex; gap: 10px; align-items: center; font-weight: 700; }
+.brand .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--primary); display: inline-block; }
+.nav a { color: var(--muted); text-decoration: none; margin-left: 16px; }
+.hero { padding: 64px 0 32px; }
+h1 { font-size: clamp(32px, 4vw, 56px); line-height: 1.1; margin: 0 0 10px; }
+.lead { color: var(--muted); max-width: 56ch; }
+.kpi-row { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; margin-top: 28px; }
+.kpi { background: var(--accent); border: 1px solid rgba(255,255,255,.08); border-radius: var(--radi); padding: 16px; text-align: center; }
+.kpi .value { font-size: 34px; font-weight: 800; }
+.section { padding: 40px 0; }
+.section h2 { font-size: clamp(24px, 3vw, 36px); margin: 0 0 10px; }
+.section p { color: var(--muted); margin-top: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 16px; }
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: var(--radi);
+  padding: 16px;
+  text-decoration: none;
+  color: var(--text);
+  transition: transform .12s ease, border-color .12s ease;
+}
+.card:hover { transform: translateY(-2px); border-color: var(--primary); }
+.card-title { font-weight: 700; min-height: 52px; }
+.card-link { color: var(--muted); font-size: 14px; }
+.footer { border-top: 1px solid rgba(255,255,255,.08); padding: 28px 0; color: var(--muted); }
+.small { font-size: 14px; color: var(--muted); }
+a.inline { color: #93c5fd; }
+</style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand"><span class="dot"></span> <span>Dr. Seyedmostafa Safavi</span></div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/smsafavi" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="about">
+      <h1>My Projects Portfolio</h1>
+      <p class="lead">
+        A collection of my projects, runnable in Google Colab.
+      </p>
+      <div class="kpi-row">
+        <div class="kpi"><div class="value">14</div><div>Projects</div></div>
+        <div class="kpi"><div class="value">1</div><div>Batches</div></div>
+        <div class="kpi"><div class="value">100%</div><div>Reproducible</div></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        
+        <a class="card" href="/colab/T01-Google_colab_guide101.ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Google Colab Guide 101</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T02-DLI(Tut)001(DATA PREPROCESSING).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Data Preprocessing</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T03-DLI(Tut)002(Linear regression).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Simple Linear Regression</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T04-DLI(Tut)003(Multiple Linear Regression).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Multiple Linear Regression</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T05-DLI(Tut)006(Logistic Reg Visualisation).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Logistic Regression Visualisation</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T06-DLI(Tut)(Decision tree classification).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Decision Tree Classification</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T07-DLI(Tut)(PimaIndian_NeuralNetwork).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Pima Indian Neural Network</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T08-DLI(Tut)(Anomaly_Detcectio_OneClassSVM).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Anomaly Detection (OneClassSVM)</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T09-DLI(Tut)(DimensionalityReduction_PCA_LDA_tSNE_Comparison_Digit Dataset).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Dimensionality Reduction (PCA, LDA, t-SNE)</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+
+        <a class="card" href="/colab/T10-DLI(Tut)(Artificial Neural Network).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Artificial Neural Network</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T11-DLI(Tut)(Natural Language Processing).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Natural Language Processing</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T12-DLI(Tut)(Convolution Neural Network(CNN)).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Convolutional Neural Network (CNN)</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T13-DLI(Tut)(All in one).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">All in One (Cybersecurity)</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+        <a class="card" href="/colab/T14-DLI(Tut)(Naive Bayes).ipynb" target="_blank" rel="noopener">
+            <div class="card-title">Naive Bayes</div>
+            <div class="card-link">View Project ↗</div>
+        </a>
+        
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="small">
+        Documentation and project map adapted from the Playbook overview and portfolio design notes
+        (see repository links on the page).
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container small">
+      © 2025 Dr. Seyedmostafa Safavi — APU Malaysia ·
+      <a class="inline" href="https://github.com/smsafavi/ai-cybersecurity-playbook" target="_blank" rel="noopener">Documentation Hub</a> ·
+      <a class="inline" href="https://github.com/smsafavi/ai-cybersecurity-lab" target="_blank" rel="noopener">Lab Repository</a>
+    </div>
+  </footer>
+</body>
+</html>
